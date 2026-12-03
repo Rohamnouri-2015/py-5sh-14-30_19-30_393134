@@ -1,5 +1,5 @@
 
 
-list_ahang={}
-def show(list_ahang:dict)->dict:
-    print(list_ahang)
+list_music={}
+def show(list_music:dict)->dict:
+    print(list_music)
