@@ -2,7 +2,7 @@
 
 
 
-from ast import Delete
+
 
 from show import *
 from add import *
